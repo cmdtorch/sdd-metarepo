@@ -22,7 +22,7 @@ latest_tag() {
 		sed 's#.*refs/tags/##' |
 		grep -E '^v?[0-9]+\.[0-9]+\.[0-9]+$' |
 		sort -V |
-		tail -1
+		head -1
 }
 
 # The installed kit version as a tag (v0.4.0), empty when the kit is not installed.
