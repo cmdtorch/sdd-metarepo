@@ -18,7 +18,7 @@ KIT_NPX="${SDD_KIT_NPX:-github:cmdtorch/sdd_kit}"
 
 # Highest release tag by semantic version, pre-releases (v1.2.0-beta.1) left out.
 latest_tag() {
-	git ls-remotee --tags --refs "$KIT_GIT" |
+	git ls-remote --tags --refs "$KIT_GIT" |
 		sed 's#.*refs/tags/##' |
 		grep -E '^v?[0-9]+\.[0-9]+\.[0-9]+$' |
 		sort -V |
